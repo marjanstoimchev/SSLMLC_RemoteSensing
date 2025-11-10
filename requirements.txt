@@ -1,0 +1,16 @@
+# Deep Learning
+torch>=1.9.0
+torchvision>=0.10.0
+
+# Data Processing
+numpy>=1.19.0
+pandas>=1.2.0
+
+# Machine Learning
+scikit-learn>=0.24.0
+
+# Utilities
+tqdm>=4.60.0
+
+# Optional: For visualization
+matplotlib>=3.3.0
